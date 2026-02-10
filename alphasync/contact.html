@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | AlphaSync - Get in Touch</title>
+    <meta name="description"
+        content="Contact AlphaSync for support, questions, or to learn more about automatic trading. We're here to help.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <img src="img/logo-1.png" alt="AlphaSync Logo" class="logo">
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav>
+                <ul id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="product.html">Product</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                    <li><a href="#get-started" class="cta-button" style="padding: 8px 20px; font-size: 1rem;">Get
+                            Started</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="contact-hero">
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-tag">CONTACT US</span>
+                <h1>We're Here to Help</h1>
+                <p class="hero-description">Have questions? Want to learn more? Reach out to us anytime.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-container">
+
+                <!-- Contact Info -->
+                <div class="contact-info-box">
+                    <h2>Get in Touch</h2>
+                    <p>We're available during market hours to answer your questions.</p>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="info-text">
+                            <h4>Phone</h4>
+                            <p>+91-936-313-5599</p>
+                            <span>Mon-Fri, 9:30 AM - 6:00 PM IST</span>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="info-text">
+                            <h4>Email</h4>
+                            <p>support@alphasync.app</p>
+                            <span>We reply within 24 hours</span>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="info-text">
+                            <h4>Office</h4>
+                            <p>No.46-AD, Karuna Conclave,<br>1st Street, Anna Nagar,<br>Chennai - 600040, India</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="info-text">
+                            <h4>Support Hours</h4>
+                            <p>Monday - Friday</p>
+                            <span>9:30 AM - 6:00 PM IST</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-box">
+                    <h2>Send Us a Message</h2>
+                    <p>Fill out the form and we'll get back to you soon.</p>
+
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Your Name *</label>
+                                <input type="text" id="name" name="name" required placeholder="John Doe">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="+91 98765 43210">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required placeholder="john@example.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">What is this about? *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Choose a topic</option>
+                                <option value="getting-started">Getting Started</option>
+                                <option value="how-it-works">How AlphaSync Works</option>
+                                <option value="pricing">Pricing & Fees</option>
+                                <option value="technical-support">Technical Support</option>
+                                <option value="account-help">Account Help</option>
+                                <option value="other">Other Question</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Your Message *</label>
+                            <textarea id="message" name="message" rows="5" required
+                                placeholder="Tell us how we can help you..."></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+
+                        <div class="form-message" id="formMessage"></div>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Help Section -->
+    <section class="quick-help">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">QUICK HELP</span>
+                <h2>Need Immediate Answers?</h2>
+            </div>
+
+            <div class="help-grid">
+                <div class="help-card">
+                    <div class="help-icon">
+                        <i class="fas fa-question-circle"></i>
+                    </div>
+                    <h3>Common Questions</h3>
+                    <p>Check our product page for answers to common questions.</p>
+                    <a href="product.html#faq" class="help-link">View FAQs <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="help-card">
+                    <div class="help-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>Learn More</h3>
+                    <p>Read about how AlphaSync works and our mission.</p>
+                    <a href="about.html" class="help-link">About Us <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="help-card">
+                    <div class="help-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Get Started</h3>
+                    <p>Ready to begin? See our simple setup process.</p>
+                    <a href="product.html#how-it-works" class="help-link">How It Works <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <img src="img/logo-1.png" alt="AlphaSync Logo">
+                    </div>
+                    <p>A technology-enabled trade copying platform...</p>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="product.html">Product</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column contact-info">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-phone"></i> +91-936-313-5599</p>
+                    <p><i class="fas fa-envelope"></i> support@alphasync.app</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Chennai, India</p>
+                </div>
+            </div>
+
+            <div class="copyright">
+                <p>AlphaSync is a technology tool. Not financial advice. Investments carry risk.</p>
+                <p>&copy; 2026 AlphaSync. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/contact.js"></script>
+</body>
+
+</html>
